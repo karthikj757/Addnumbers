@@ -25,8 +25,8 @@ Step 7: Save and run the application.
 Program to create and design an android application to add two numbers using Intent.
 ```
 Program
-Developed by : Aniruth S
-Register No  : 212225040020
+Developed by :  Karthik J
+Register No  : 212225040176
 ```
 **MainActivity.java**
 ```java
